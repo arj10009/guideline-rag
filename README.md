@@ -2,11 +2,15 @@
 
 **Only if you can check it. This one shows you the exact sentence every answer came from, in one click.**
 
-A one-minute tour (no sound):
+A one-minute tour, with sound:
 
 
 
-https://github.com/user-attachments/assets/d28608fa-c70d-4f16-bf82-8a898538ba49
+
+
+https://github.com/user-attachments/assets/da2ccb9b-1d6c-4a81-bddf-86c1a5007bec
+
+
 
 
 
