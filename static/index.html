@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guideline chatbot</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%230d4b47'/><path d='M3 9.5h10' stroke='%23ffe14a' stroke-width='4'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="chat" aria-label="Chat">
+  <header>
+    <p class="name"><svg viewBox="0 0 26 14" aria-hidden="true"><path d="M3 8.5 23 5.5"/></svg>Guideline chatbot</p>
+    <button id="how" type="button">Take the tour</button>
+    <button id="restart" type="button" hidden>New chat</button>
+  </header>
+  <p id="notice" class="notice" hidden></p>
+  <div id="log" class="log" aria-live="polite"></div>
+  <form id="composer">
+    <label for="question" class="sr">Your question</label>
+    <textarea id="question" rows="1" maxlength="500" placeholder="Ask about any of the five guidelines"></textarea>
+    <button type="submit">Ask</button>
+  </form>
+  <p class="small">Demonstration only. Not for use in patient care.</p>
+</section>
+
+<section class="viewer" aria-label="Guideline">
+  <header>
+    <button id="back" type="button">Back to chat</button>
+    <nav id="tabs" aria-label="Guidelines"></nav>
+    <div class="about">
+      <p id="title"></p>
+      <form id="goto">
+        <label for="page">Page</label>
+        <input id="page" type="number" min="1" inputmode="numeric">
+        <span id="total"></span>
+        <a id="pdf" target="_blank" rel="noopener">Open PDF</a>
+      </form>
+    </div>
+  </header>
+  <div id="intro" class="intro">
+    <h2>The five guidelines it answers from</h2>
+    <div id="covers" class="covers"></div>
+  </div>
+  <div id="pages" class="pages" tabindex="0" aria-label="Guideline pages"></div>
+</section>
+
+<svg id="thread" class="thread" aria-hidden="true"><path class="edge" pathLength="1"/><path class="ink" pathLength="1"/><circle r="5"/></svg>
+<script src="tour.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

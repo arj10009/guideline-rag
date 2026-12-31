@@ -1,0 +1,313 @@
+[
+ {
+  "question": "What HbA1c target should I aim for in most adults with type 2 diabetes?",
+  "steps": [
+   {
+    "found": {
+     "diabetes": 9
+    }
+   },
+   {
+    "result": {
+     "status": "answered",
+     "points": [
+      {
+       "segments": [
+        {
+         "text": "For most adults with type 2 diabetes, the guideline suggests an ",
+         "link": null
+        },
+        {
+         "text": "HbA1c range of 7.0–8.5%",
+         "link": {
+          "doc": "diabetes",
+          "page": 41,
+          "boxes": [
+           {
+            "page": 41,
+            "x": 0.18258807861727047,
+            "y": 0.6223029705009075,
+            "w": 0.6734271953308505,
+            "h": 0.014196954592309817
+           },
+           {
+            "page": 41,
+            "x": 0.1830586826100069,
+            "y": 0.6415756687973485,
+            "w": 0.08166667215185228,
+            "h": 0.011015150282118056
+           }
+          ],
+          "quote": "We suggest an HbA1c range of 7.0–8.5% for most patients, if it can be safely achieved.",
+          "where": "Recommendation 10",
+          "grade": "Weak for"
+         }
+        },
+        {
+         "text": ", if it can be safely achieved.",
+         "link": null
+        }
+       ],
+       "unproven_figures": []
+      },
+      {
+       "segments": [
+        {
+         "text": "The guideline suggests ",
+         "link": null
+        },
+        {
+         "text": "setting an individualized HbA1c target range",
+         "link": {
+          "doc": "diabetes",
+          "page": 39,
+          "boxes": [
+           {
+            "page": 39,
+            "x": 0.18258792902129928,
+            "y": 0.22637870094992896,
+            "w": 0.6166186239205155,
+            "h": 0.014060588798137626
+           },
+           {
+            "page": 39,
+            "x": 0.18311731176438675,
+            "y": 0.24548470853555082,
+            "w": 0.6871237411997677,
+            "h": 0.0140303024137863
+           },
+           {
+            "page": 39,
+            "x": 0.1830584582160501,
+            "y": 0.2645756114612926,
+            "w": 0.6357849096161088,
+            "h": 0.01419699312460543
+           },
+           {
+            "page": 39,
+            "x": 0.18307801788928463,
+            "y": 0.2842422639480745,
+            "w": 0.10239871654635162,
+            "h": 0.013772752549913194
+           }
+          ],
+          "quote": "We suggest setting an individualized HbA1c target range based on the clinician’s appraisal of the risk benefit ratio, patient characteristics, presence or absence of type 2 diabetes mellitus complications, comorbidities, and life expectancy.",
+          "where": "Recommendation 9",
+          "grade": "Weak for"
+         }
+        },
+        {
+         "text": " based on the balance of benefits and risks, patient characteristics, diabetes complications, comorbidities, and life expectancy.",
+         "link": null
+        }
+       ],
+       "unproven_figures": []
+      }
+     ],
+     "not_covered": null,
+     "withheld": 0,
+     "usage": {
+      "model": "gpt-6.2-sol",
+      "input": 2893,
+      "output": 296,
+      "cost": 0.0041499
+     }
+    }
+   }
+  ]
+ },
+ {
+  "question": "What if they also have chronic kidney disease?",
+  "steps": [
+   {
+    "found": {
+     "ckd": 2,
+     "diabetes": 7
+    }
+   },
+   {
+    "result": {
+     "status": "answered",
+     "points": [
+      {
+       "segments": [
+        {
+         "text": "The April 2025 kidney disease guideline sets an HbA1c target of ",
+         "link": null
+        },
+        {
+         "text": "7-8.5% for most patients",
+         "link": {
+          "doc": "ckd",
+          "page": 124,
+          "boxes": [
+           {
+            "page": 124,
+            "x": 0.3753579831590839,
+            "y": 0.26345909966362846,
+            "w": 0.43594235688253163,
+            "h": 0.01192181519787721
+           }
+          ],
+          "quote": "Target HbA1c 7-8.5% in most patients with diabetes and CKD",
+          "where": "Appendix H. Management of CKD Table",
+          "grade": null
+         }
+        },
+        {
+         "text": " with type 2 diabetes and chronic kidney disease.",
+         "link": null
+        }
+       ],
+       "unproven_figures": []
+      },
+      {
+       "segments": [
+        {
+         "text": "The kidney disease guideline says ",
+         "link": null
+        },
+        {
+         "text": "HbA1c <7%",
+         "link": {
+          "doc": "ckd",
+          "page": 124,
+          "boxes": [
+           {
+            "page": 124,
+            "x": 0.3762856277765012,
+            "y": 0.27997419569227433,
+            "w": 0.4108988444010417,
+            "h": 0.01192181519787721
+           },
+           {
+            "page": 124,
+            "x": 0.3755044625475516,
+            "y": 0.2931176387902462,
+            "w": 0.44658733193391287,
+            "h": 0.01180868437795928
+           },
+           {
+            "page": 124,
+            "x": 0.37605779311236215,
+            "y": 0.3062242450136127,
+            "w": 0.15687007530062808,
+            "h": 0.01192181519787721
+           }
+          ],
+          "quote": "HbA1c <7% is appropriate for patients with life expectancy greater than 10-15 years and mild microvascular complications, if it can be safely done",
+          "where": "Appendix H. Management of CKD Table",
+          "grade": null
+         }
+        },
+        {
+         "text": " is appropriate if it can be safely achieved in patients with a life expectancy ",
+         "link": null
+        },
+        {
+         "text": "greater than 10-15 years",
+         "link": {
+          "doc": "ckd",
+          "page": 124,
+          "boxes": [
+           {
+            "page": 124,
+            "x": 0.3762856277765012,
+            "y": 0.27997419569227433,
+            "w": 0.4108988444010417,
+            "h": 0.01192181519787721
+           },
+           {
+            "page": 124,
+            "x": 0.3755044625475516,
+            "y": 0.2931176387902462,
+            "w": 0.44658733193391287,
+            "h": 0.01180868437795928
+           },
+           {
+            "page": 124,
+            "x": 0.37605779311236215,
+            "y": 0.3062242450136127,
+            "w": 0.15687007530062808,
+            "h": 0.01192181519787721
+           }
+          ],
+          "quote": "HbA1c <7% is appropriate for patients with life expectancy greater than 10-15 years and mild microvascular complications, if it can be safely done",
+          "where": "Appendix H. Management of CKD Table",
+          "grade": null
+         }
+        },
+        {
+         "text": " and mild microvascular complications.",
+         "link": null
+        }
+       ],
+       "unproven_figures": []
+      },
+      {
+       "segments": [
+        {
+         "text": "The kidney disease guideline gives a target of ",
+         "link": null
+        },
+        {
+         "text": "HbA1c 8-9%",
+         "link": {
+          "doc": "ckd",
+          "page": 124,
+          "boxes": [
+           {
+            "page": 124,
+            "x": 0.3753579831590839,
+            "y": 0.32289092709319756,
+            "w": 0.4258274751551011,
+            "h": 0.01192181519787721
+           },
+           {
+            "page": 124,
+            "x": 0.37558581782322303,
+            "y": 0.33592116230666036,
+            "w": 0.37568096086090685,
+            "h": 0.01192181519787721
+           },
+           {
+            "page": 124,
+            "x": 0.37556956172768585,
+            "y": 0.3489514745847143,
+            "w": 0.4008812997855392,
+            "h": 0.011783484256628788
+           },
+           {
+            "page": 124,
+            "x": 0.37605779311236215,
+            "y": 0.36234645650844377,
+            "w": 0.0925205704433466,
+            "h": 0.011557107019906093
+           }
+          ],
+          "quote": "Target HbA1c 8-9% for patients with type 2 diabetes with life expectancy <5 years, significant comorbid conditions, advanced complications of diabetes, or difficulties in self-management",
+          "where": "Appendix H. Management of CKD Table",
+          "grade": null
+         }
+        },
+        {
+         "text": " for patients with a life expectancy <5 years, significant comorbidities, advanced diabetes complications, or difficulties with self-management.",
+         "link": null
+        }
+       ],
+       "unproven_figures": []
+      }
+     ],
+     "not_covered": null,
+     "withheld": 0,
+     "usage": {
+      "model": "gpt-6.2-sol",
+      "input": 2994,
+      "output": 486,
+      "cost": 0.010848
+     }
+    }
+   }
+  ]
+ }
+]
