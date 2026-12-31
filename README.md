@@ -4,7 +4,11 @@
 
 A one-minute tour (no sound):
 
-[Watch the tour](docs/tour.mp4)
+
+
+https://github.com/user-attachments/assets/d28608fa-c70d-4f16-bf82-8a898538ba49
+
+
 
 Ask a clinical question on the left. You get a short answer drawn only from five US clinical guidelines (824 pages). Click any yellow words, and the page they came from opens on the right with the sentence highlighted.
 
