@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 256" width="880" height="256" role="img" aria-label="Every quote is checked in code. If a quote is not in the guideline, that statement is thrown away before you see it. If it is there, it is linked and highlighted." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="432" height="256" rx="20" fill="#2c1a12" />
+<text x="28" y="42" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">A quote that isn’t there</text>
+<rect x="28" y="64" width="376" height="116" rx="12" fill="#ffffff" />
+<text x="48" y="99" font-size="17.5" font-weight="400" fill="#111418" text-anchor="start">“…is recommended for</text>
+<text x="48" y="127" font-size="17.5" font-weight="400" fill="#111418" text-anchor="start">every patient…”</text>
+<text x="48" y="155" font-size="17.5" font-weight="400" fill="#111418" text-anchor="start">(an invented example)</text>
+<rect x="0" y="200" width="432" height="56" rx="20" fill="#e76624" />
+<rect x="0" y="200" width="432" height="24" rx="0" fill="#e76624" />
+<path d="M34 220L50 236M50 220L34 236" fill="none" stroke="#1b1207" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="64" y="235" font-size="20" font-weight="700" fill="#1b1207" text-anchor="start">Thrown away before you see it</text>
+<rect x="448" y="0" width="432" height="256" rx="20" fill="#10233b" />
+<text x="476" y="42" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">A quote that is</text>
+<rect x="476" y="64" width="376" height="116" rx="12" fill="#ffffff" />
+<rect x="492" y="80" width="270" height="25" rx="3" fill="#ffe45c" />
+<text x="496" y="99" font-size="17.5" font-weight="400" fill="#111418" text-anchor="start">“…we suggest sacubitril/valsartan</text>
+<rect x="492" y="108" width="158" height="25" rx="3" fill="#ffe45c" />
+<text x="496" y="127" font-size="17.5" font-weight="400" fill="#111418" text-anchor="start">as an alternative to</text>
+<rect x="492" y="136" width="128" height="25" rx="3" fill="#ffe45c" />
+<text x="496" y="155" font-size="17.5" font-weight="400" fill="#111418" text-anchor="start">monotherapy…”</text>
+<rect x="448" y="200" width="432" height="56" rx="20" fill="#1f72d4" />
+<rect x="448" y="200" width="432" height="24" rx="0" fill="#1f72d4" />
+<path d="M482 228l6.0 6.0l10.4 -12.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="512" y="235" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">Linked and highlighted</text>
+</svg>
